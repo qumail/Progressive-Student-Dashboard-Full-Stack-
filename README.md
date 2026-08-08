@@ -111,7 +111,7 @@ Additional seeded students: `student2@example.com` through `student5@example.com
 
 ## Screenshots
 
-<!-- Add screenshots of the dashboard here -->
+![alt text](image.png)
 
 ## Design Decisions
 
