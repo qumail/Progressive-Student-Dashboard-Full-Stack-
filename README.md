@@ -95,6 +95,8 @@ Additional seeded students: `student2@example.com` through `student5@example.com
 | POST | `/api/activities` | Log lesson completion |
 | GET | `/api/recommendations` | Recommendation List |
 
+API Documentation Link: https://docs.google.com/document/d/1KIPgGHP1hjT0QHFVD4uJANqXSn0h2cB1UGQrsORHixA/edit?usp=sharing
+
 ### Dashboard Response Shape
 
 ```json
