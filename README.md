@@ -110,8 +110,14 @@ Additional seeded students: `student2@example.com` through `student5@example.com
 ```
 
 ## Screenshots
-
+Login Screen
 ![alt text](image.png)
+
+Student Dashboard Screen
+![alt text](image-1.png)
+
+Mentor Dashboard Screen
+![alt text](image-2.png)
 
 ## Design Decisions
 
